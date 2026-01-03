@@ -1,0 +1,8 @@
+{
+  "smtp_server": "smtp.163.com",
+  "smtp_port": 465,
+  "sender_email": "your_email@163.com",
+  "sender_password": "your_email_password_or_app_specific_password",
+  "recipient_email": "richardwu710@163.com",
+  "news_api_key": "your_newsapi_key_here_optional"
+}
